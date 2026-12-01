@@ -8,16 +8,16 @@
 }
 
 :root {
-  /* clean high-contrast light — maximum readability */
-  --bg:   #FFFFFF;   /* pure white */
-  --bg2:  #F5F5F5;   /* subtle section bg */
-  --bg3:  #EBEBEB;   /* chip / input bg */
-  --ink:  #111111;   /* near-black — 18:1 contrast */
-  --ink2: #333333;   /* body — 12:1 */
-  --ink3: #777777;   /* muted labels — 4.5:1 */
-  --rule: #E0E0E0;   /* dividers */
-  --hi:   #111111;   /* black — links & accents (like the reference) */
-  --hi2:  #0F766E;   /* teal — academia toggle */
+  /* off-white high-contrast — matches reference portfolio */
+  --bg:   #F5F5F0;   /* warm off-white — not harsh */
+  --bg2:  #EEEEEA;
+  --bg3:  #E4E4DF;
+  --ink:  #111111;   /* 16:1 on --bg */
+  --ink2: #444444;   /* body — 9:1 */
+  --ink3: #888888;   /* muted — 4.5:1 */
+  --rule: #DDDDD8;
+  --hi:   #111111;
+  --hi2:  #0F766E;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -42,16 +42,15 @@ body {
   margin: 0 0 .5rem;
 }
 
-/* section heading */
+/* section heading — plain label like reference */
 .sh {
   font-family: var(--font-sans);
-  font-weight: 600;
-  font-size: 1.1rem;
-  letter-spacing: .06em;
-  text-transform: uppercase;
-  color: var(--ink3);
-  margin: 0 0 1.75rem;
+  font-weight: 400;
+  font-size: 1rem;
+  color: var(--ink);
+  margin: 0 0 1.5rem;
   line-height: 1.2;
+  letter-spacing: 0;
 }
 
 /* social chip */

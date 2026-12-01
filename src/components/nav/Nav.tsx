@@ -14,7 +14,7 @@ export default function Nav() {
 
   return (
     <nav className="h-[56px] flex items-center justify-between px-10 sticky top-0 z-20 border-b border-[var(--rule)] backdrop-blur-sm"
-         style={{ background: 'rgba(255,255,255,.97)' }}>
+         style={{ background: 'rgba(245,245,240,.97)' }}>
 
       <a href="#top" className="text-[.88rem] text-[var(--ink)] no-underline tracking-wide">
         ~/<em className="not-italic text-[var(--hi)]">michael</em>

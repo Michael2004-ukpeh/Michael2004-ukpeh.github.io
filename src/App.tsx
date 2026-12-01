@@ -20,7 +20,7 @@ export default function App() {
   return (
     <ModeProvider>
       <Nav />
-      <main style={{ maxWidth: 900, margin: '0 auto', padding: '0 48px 100px' }}>
+      <main style={{ maxWidth: 680, margin: '0 auto', padding: '0 32px 100px' }}>
         <Hero />
         <About />
         <Skills />
