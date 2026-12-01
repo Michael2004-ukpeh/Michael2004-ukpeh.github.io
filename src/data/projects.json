@@ -24,14 +24,6 @@
     "link": null
   },
   {
-    "id": "result-system",
-    "status": "archived",
-    "title": "Student Result Management System",
-    "description": "Decoupled a rule-based spreadsheet-parsing engine from transactional database services to prevent database lockups from batch uploads. Async backend in Express.js scaling to thousands of student records. Published in IJIRD 2025.",
-    "stack": ["Express.js", "PostgreSQL", "Node.js"],
-    "link": null
-  },
-  {
     "id": "ivorypay",
     "status": "archived",
     "title": "Ivorypay Solana SDK",

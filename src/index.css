@@ -1,21 +1,20 @@
-@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Inter:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,700;1,400&display=swap');
 @import "tailwindcss";
 
 @theme {
-  --font-mono: 'IBM Plex Mono', monospace;
-  --font-serif: 'Fraunces', Georgia, serif;
-  --font-sans:  'Inter', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', 'Courier New', monospace;
+  --font-serif: 'IBM Plex Mono', monospace;
+  --font-sans:  'IBM Plex Mono', monospace;
 }
 
 :root {
-  /* off-white high-contrast — matches reference portfolio */
-  --bg:   #F5F5F0;   /* warm off-white — not harsh */
-  --bg2:  #EEEEEA;
-  --bg3:  #E4E4DF;
-  --ink:  #111111;   /* 16:1 on --bg */
-  --ink2: #444444;   /* body — 9:1 */
-  --ink3: #888888;   /* muted — 4.5:1 */
-  --rule: #DDDDD8;
+  --bg:   #FFFFFF;
+  --bg2:  #F4F4F4;
+  --bg3:  #EBEBEB;
+  --ink:  #111111;
+  --ink2: #333333;
+  --ink3: #888888;
+  --rule: #E0E0E0;
   --hi:   #111111;
   --hi2:  #0F766E;
 }
@@ -26,48 +25,21 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--ink);
-  font-family: var(--font-sans);
-  font-size: 15.5px;
+  font-family: var(--font-mono);
+  font-size: 14px;
   line-height: 1.7;
   -webkit-font-smoothing: antialiased;
 }
 
-/* section number */
-.sec-n {
-  font-family: var(--font-mono);
-  font-size: .58rem;
-  letter-spacing: .18em;
-  text-transform: uppercase;
-  color: var(--ink3);
-  margin: 0 0 .5rem;
-}
-
-/* section heading — plain label like reference */
+/* section heading */
 .sh {
-  font-family: var(--font-sans);
-  font-weight: 400;
-  font-size: 1rem;
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 1.3rem;
   color: var(--ink);
-  margin: 0 0 1.5rem;
+  margin: 0 0 1.75rem;
   line-height: 1.2;
-  letter-spacing: 0;
 }
-
-/* social chip */
-.soc {
-  display: inline-flex;
-  align-items: center;
-  gap: .35rem;
-  font-size: .7rem;
-  letter-spacing: .06em;
-  color: var(--ink2);
-  text-decoration: none;
-  border: 1px solid var(--rule);
-  padding: .35rem .85rem;
-  border-radius: 2px;
-  transition: border-color .15s, color .15s;
-}
-.soc:hover { color: var(--hi); border-color: var(--hi); }
 
 @media (max-width: 700px) {
   .nav-links { display: none; }

@@ -7,16 +7,20 @@ export default function News({ items }: { items: NewsItem[] }) {
   if (!visible.length) return null
 
   return (
-    <section id="news" className="pt-[64px] pb-4 border-t border-[var(--rule)]">
+    <section id="news" className="pt-12 pb-4 border-t border-[var(--rule)]">
       <h2 className="sh">News</h2>
-      {visible.map((n, i) => (
-        <div key={i} className="grid gap-4 items-start py-3.5 border-b border-[var(--rule)] last:border-b-0"
-             style={{ gridTemplateColumns: '76px 1fr' }}>
-          <span className="text-[.65rem] text-[var(--ink3)] leading-relaxed pt-0.5 tabular-nums">{n.date}</span>
-          <p className="text-[.84rem] text-[var(--ink2)] leading-[1.75]"
-             dangerouslySetInnerHTML={{ __html: n.text }} />
-        </div>
-      ))}
+      <div>
+        {visible.map((n, i) => (
+          <div key={i} className="grid gap-3 mb-4"
+               style={{ gridTemplateColumns: '100px 1fr', alignItems: 'start' }}>
+            <span className="text-[.82rem] font-bold" style={{ color: 'var(--ink)', paddingTop: '1px' }}>
+              {n.date}:
+            </span>
+            <p className="text-[.88rem] leading-[1.75] m-0" style={{ color: 'var(--ink2)' }}
+               dangerouslySetInnerHTML={{ __html: n.text }} />
+          </div>
+        ))}
+      </div>
     </section>
   )
 }

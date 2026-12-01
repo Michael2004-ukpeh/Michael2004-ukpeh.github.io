@@ -4,8 +4,7 @@ import Hero from './components/sections/Hero'
 import About from './components/sections/About'
 import Skills from './components/sections/Skills'
 import Research from './components/sections/Research'
-import Experience from './components/sections/Experience'
-import Projects from './components/sections/Projects'
+import WorkAndProjects from './components/sections/WorkAndProjects'
 import News from './components/sections/News'
 import Contact from './components/sections/Contact'
 
@@ -20,14 +19,16 @@ export default function App() {
   return (
     <ModeProvider>
       <Nav />
-      <main style={{ maxWidth: 680, margin: '0 auto', padding: '0 32px 100px' }}>
+      <main style={{ maxWidth: 860, margin: '0 auto', padding: '0 36px 100px' }}>
         <Hero />
-        <About />
-        <Skills />
-        <Research items={researchData as ResearchItem[]} />
-        <Experience items={experienceData as ExperienceItem[]} />
-        <Projects items={projectsData as ProjectItem[]} />
         <News items={newsData as NewsItem[]} />
+        <WorkAndProjects
+          experience={experienceData as ExperienceItem[]}
+          projects={projectsData as ProjectItem[]}
+        />
+        <Research items={researchData as ResearchItem[]} />
+        <Skills />
+        <About />
         <Contact />
       </main>
     </ModeProvider>

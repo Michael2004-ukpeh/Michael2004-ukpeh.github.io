@@ -2,72 +2,53 @@ import { useMode } from '../../lib/ModeContext'
 import type { Mode } from '../../lib/types'
 
 const links = [
-  { href: '#about',      label: 'about' },
-  { href: '#research',   label: 'research' },
-  { href: '#experience', label: 'experience' },
-  { href: '#projects',   label: 'projects' },
-  { href: '#news',       label: 'news' },
+  { href: '#about',      label: 'About' },
+  { href: '#research',   label: 'Research' },
+  { href: '#experience', label: 'Work' },
+  { href: '#projects',   label: 'Projects' },
+  { href: '#news',       label: 'News' },
 ]
 
 export default function Nav() {
   const { mode, setMode } = useMode()
 
   return (
-    <nav className="h-[56px] flex items-center justify-between px-10 sticky top-0 z-20 border-b border-[var(--rule)] backdrop-blur-sm"
-         style={{ background: 'rgba(245,245,240,.97)' }}>
+    /* Centered pill nav — fixed top, doesn't span full width */
+    <div className="fixed top-5 left-0 right-0 z-20 flex justify-center pointer-events-none">
+      <nav className="pointer-events-auto flex items-center gap-1 px-2 py-1.5 rounded-full border border-[var(--rule)]"
+           style={{ background: 'rgba(255,255,255,.95)', backdropFilter: 'blur(8px)',
+                    boxShadow: '0 1px 8px rgba(0,0,0,.08)' }}>
 
-      <a href="#top" className="text-[.88rem] text-[var(--ink)] no-underline tracking-wide">
-        ~/<em className="not-italic text-[var(--hi)]">michael</em>
-      </a>
+        {/* Initials avatar */}
+        <a href="#top"
+           className="w-8 h-8 rounded-full flex items-center justify-center no-underline mr-1 shrink-0"
+           style={{ background: 'var(--ink)', color: '#fff', fontSize: '.72rem', fontWeight: 700 }}>
+          MU
+        </a>
 
-      <ul className="nav-links flex items-center gap-2 list-none m-0 p-0">
         {links.map(l => (
-          <li key={l.href}>
-            <a href={l.href}
-               className="text-[.68rem] tracking-wide text-[var(--ink2)] no-underline px-2.5 py-1.5 border border-transparent rounded-sm transition-all hover:text-[var(--ink)] hover:border-[var(--rule)]">
-              {l.label}
-            </a>
-          </li>
+          <a key={l.href} href={l.href}
+             className="no-underline px-3 py-1 rounded-full text-[.78rem] text-[var(--ink2)] transition-all hover:bg-[var(--bg2)] hover:text-[var(--ink)]">
+            {l.label}
+          </a>
         ))}
 
-        <li>
-          <div className="flex items-center border border-[var(--rule)] rounded-sm overflow-hidden"
-               style={{ background: 'var(--bg3)' }}>
-            {(['academia', 'industry'] as Mode[]).map((m, i) => (
-              <span key={m} className="contents">
-                {i === 1 && <div className="w-px h-4 bg-[var(--rule)]" />}
-                <button
-                  onClick={() => setMode(m)}
-                  className="text-[.65rem] tracking-widest lowercase px-3 py-1.5 border-none cursor-pointer transition-all"
-                  style={{
-                    fontFamily: 'var(--font-mono)',
-                    background: mode === m ? '#fff' : 'transparent',
-                    color: mode === m
-                      ? (m === 'academia' ? 'var(--hi2)' : 'var(--hi)')
-                      : 'var(--ink3)',
-                    boxShadow: mode === m ? '0 1px 3px rgba(0,0,0,.08)' : 'none',
-                  }}
-                >
-                  {m}
-                </button>
-              </span>
-            ))}
-          </div>
-        </li>
+        <div className="w-px h-4 mx-1" style={{ background: 'var(--rule)' }} />
 
-        <li>
-          <a href={mode === 'academia' ? '/cv-academic.pdf' : '/cv-dev.pdf'}
-             download
-             target="_blank" rel="noopener noreferrer"
-             className="flex items-center gap-1.5 text-[.7rem] font-medium tracking-wide px-3.5 py-1.5 rounded-sm no-underline transition-all"
-             style={{ background: 'var(--ink)', color: '#fff', fontFamily: 'var(--font-sans)', borderRadius: '999px', padding: '.35rem 1rem' }}>
-            <svg width="11" height="11" viewBox="0 0 12 12" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
-              <path d="M6 1v7M3 6l3 3 3-3M2 11h8"/>
-            </svg>
-            Resume
-          </a>
-        </li>
-      </ul>
-    </nav>
+        {/* Mode toggle — compact */}
+        {(['academia', 'industry'] as Mode[]).map(m => (
+          <button key={m}
+            onClick={() => setMode(m)}
+            className="px-2.5 py-1 rounded-full text-[.72rem] border-none cursor-pointer transition-all"
+            style={{
+              fontFamily: 'var(--font-mono)',
+              background: mode === m ? 'var(--ink)' : 'transparent',
+              color: mode === m ? '#fff' : 'var(--ink3)',
+            }}>
+            {m === 'academia' ? 'acad' : 'dev'}
+          </button>
+        ))}
+      </nav>
+    </div>
   )
 }
