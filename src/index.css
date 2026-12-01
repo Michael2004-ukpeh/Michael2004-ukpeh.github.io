@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Inter:wght@300;400;500&family=IBM+Plex+Mono:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Inter:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap');
 @import "tailwindcss";
 
 @theme {
@@ -8,16 +8,16 @@
 }
 
 :root {
-  /* warm light palette — easy on the eyes */
-  --bg:   #FAFAF8;   /* warm near-white */
-  --bg2:  #F2F0EC;   /* slightly deeper warm */
-  --bg3:  #E8E5DF;   /* input / chip bg */
-  --ink:  #1A1816;   /* near-black warm */
-  --ink2: #4A4844;   /* mid text */
-  --ink3: #9A9690;   /* muted / labels */
-  --rule: #DDD9D3;   /* dividers */
-  --hi:   #2563EB;   /* strong blue — links & accents */
-  --hi2:  #0D9488;   /* teal — academia toggle */
+  /* clean high-contrast light — maximum readability */
+  --bg:   #FFFFFF;   /* pure white */
+  --bg2:  #F5F5F5;   /* subtle section bg */
+  --bg3:  #EBEBEB;   /* chip / input bg */
+  --ink:  #111111;   /* near-black — 18:1 contrast */
+  --ink2: #333333;   /* body — 12:1 */
+  --ink3: #777777;   /* muted labels — 4.5:1 */
+  --rule: #E0E0E0;   /* dividers */
+  --hi:   #111111;   /* black — links & accents (like the reference) */
+  --hi2:  #0F766E;   /* teal — academia toggle */
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -44,10 +44,12 @@ body {
 
 /* section heading */
 .sh {
-  font-family: var(--font-serif);
-  font-weight: 300;
-  font-size: 1.75rem;
-  color: var(--ink);
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 1.1rem;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--ink3);
   margin: 0 0 1.75rem;
   line-height: 1.2;
 }

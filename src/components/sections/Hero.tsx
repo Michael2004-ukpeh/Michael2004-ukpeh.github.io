@@ -54,31 +54,42 @@ export default function Hero() {
       <div className="flex items-start gap-10">
         {/* text */}
         <div className="flex-1 min-w-0">
-          <p className="font-mono text-[.65rem] tracking-[.2em] uppercase text-[var(--ink3)] mb-4">
-            {isAcad ? 'software engineer · researcher' : 'software engineer · systems & infrastructure'}
-          </p>
-
-          <h1 className="font-serif font-light leading-[1.05] text-[var(--ink)] mb-6"
-              style={{ fontSize: 'clamp(2.8rem, 6vw, 5rem)' }}>
-            Michael<br />Ukpeh
+          <h1 className="font-sans leading-[1.0] text-[var(--ink)] mb-5"
+              style={{ fontSize: 'clamp(3.2rem, 7vw, 5.5rem)', fontWeight: 700, letterSpacing: '-0.02em' }}>
+            Michael Ukpeh
           </h1>
 
-          <p className="font-mono text-[.9rem] text-[var(--ink2)] leading-[1.9] mb-8"
-             style={{ maxWidth: '44ch' }}>
+          <p className="text-[1.1rem] text-[var(--ink2)] leading-[1.75] mb-3"
+             style={{ maxWidth: '52ch', fontWeight: 400 }}>
             {isAcad
-              ? 'Building systems. Studying the ones I build.'
-              : 'Backend infrastructure. Systems programming. Ships.'}
+              ? 'Software engineer and researcher. I build systems — schedulers, inference pipelines, event-driven backends — and study the ones I build.'
+              : 'Software engineer focused on backend infrastructure and systems programming. I build things that run in production.'}
           </p>
 
-          <div className="flex flex-wrap gap-2.5">
-            <a href="https://github.com/Michael2004-ukpeh" target="_blank" rel="noopener noreferrer" className="soc">
-              GitHub
+          <p className="text-[1rem] text-[var(--ink2)] leading-[1.75] mb-8"
+             style={{ maxWidth: '52ch' }}>
+            {isAcad
+              ? 'Currently researching OS scheduling theory applied to CPU-hosted LLM inference at UNIPORT.'
+              : <>Easy to reach at <a href="mailto:marcelukpeh@gmail.com" style={{ color: 'var(--ink)', borderBottom: '1px solid var(--ink)' }}>marcelukpeh@gmail.com</a>.</>}
+          </p>
+
+          <div className="flex flex-wrap gap-3">
+            <a href={isAcad ? '/cv-academic.pdf' : '/cv-dev.pdf'}
+               download target="_blank" rel="noopener noreferrer"
+               className="flex items-center gap-2 no-underline"
+               style={{ background: 'var(--ink)', color: '#fff', fontSize: '.9rem', fontWeight: 500,
+                        padding: '.6rem 1.4rem', borderRadius: '999px', letterSpacing: '-.01em' }}>
+              <svg width="13" height="13" viewBox="0 0 12 12" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M6 1v7M3 6l3 3 3-3M2 11h8"/>
+              </svg>
+              Download résumé
             </a>
-            <a href="https://linkedin.com/in/michael-ukpeh-a732341a6" target="_blank" rel="noopener noreferrer" className="soc">
-              LinkedIn
-            </a>
-            <a href="mailto:marcelukpeh@gmail.com" className="soc">
-              Email
+            <a href="https://linkedin.com/in/michael-ukpeh-a732341a6" target="_blank" rel="noopener noreferrer"
+               className="flex items-center gap-2 no-underline"
+               style={{ background: 'transparent', color: 'var(--ink)', fontSize: '.9rem', fontWeight: 500,
+                        padding: '.6rem 1.4rem', borderRadius: '999px', border: '1.5px solid var(--rule)',
+                        letterSpacing: '-.01em' }}>
+              LinkedIn →
             </a>
           </div>
         </div>

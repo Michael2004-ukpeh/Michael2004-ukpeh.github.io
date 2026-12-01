@@ -14,7 +14,7 @@ export default function Nav() {
 
   return (
     <nav className="h-[56px] flex items-center justify-between px-10 sticky top-0 z-20 border-b border-[var(--rule)] backdrop-blur-sm"
-         style={{ background: 'rgba(250,250,248,.96)' }}>
+         style={{ background: 'rgba(255,255,255,.97)' }}>
 
       <a href="#top" className="text-[.88rem] text-[var(--ink)] no-underline tracking-wide">
         ~/<em className="not-italic text-[var(--hi)]">michael</em>
@@ -60,7 +60,7 @@ export default function Nav() {
              download
              target="_blank" rel="noopener noreferrer"
              className="flex items-center gap-1.5 text-[.7rem] font-medium tracking-wide px-3.5 py-1.5 rounded-sm no-underline transition-all"
-             style={{ background: 'var(--hi)', color: '#fff', fontFamily: 'var(--font-sans)' }}>
+             style={{ background: 'var(--ink)', color: '#fff', fontFamily: 'var(--font-sans)', borderRadius: '999px', padding: '.35rem 1rem' }}>
             <svg width="11" height="11" viewBox="0 0 12 12" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
               <path d="M6 1v7M3 6l3 3 3-3M2 11h8"/>
             </svg>
