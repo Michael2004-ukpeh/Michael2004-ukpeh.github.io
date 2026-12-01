@@ -55,7 +55,7 @@ export default function Hero() {
             MICHAEL UKPEH
           </div>
 
-          <p className="text-[.9rem] leading-[1.8] mb-5" style={{ color: 'var(--ink2)', maxWidth: '48ch' }}>
+          <p className="text-[.9rem] leading-[1.8] mb-5" style={{ color: 'var(--ink2)', maxWidth: '65ch' }}>
             {isAcad
               ? "I'm a software engineer and researcher. I build systems — schedulers, inference pipelines, event-driven backends — and study the ones I build. Currently asking whether classical OS scheduling theory transfers to CPU-hosted LLM inference."
               : "I'm a software engineer focused on backend infrastructure and systems programming. I build things that run in production — inference stacks, event-driven backends, APIs, internal tooling that makes teams move faster."}
