@@ -23,7 +23,6 @@ const rows = [
 export default function Skills() {
   return (
     <section id="skills" className="pt-[64px] pb-4 border-t border-[var(--rule)]">
-      <p className="sec-n">02 / skills</p>
       <h2 className="sh">Skills</h2>
       {rows.map(row => (
         <div key={row.label} className="grid gap-3 items-start py-3.5 border-b border-[var(--rule)] last:border-b-0"

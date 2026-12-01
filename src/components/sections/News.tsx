@@ -8,7 +8,6 @@ export default function News({ items }: { items: NewsItem[] }) {
 
   return (
     <section id="news" className="pt-[64px] pb-4 border-t border-[var(--rule)]">
-      <p className="sec-n">08 / news</p>
       <h2 className="sh">News</h2>
       {visible.map((n, i) => (
         <div key={i} className="grid gap-4 items-start py-3.5 border-b border-[var(--rule)] last:border-b-0"

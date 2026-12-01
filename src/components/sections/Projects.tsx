@@ -14,7 +14,6 @@ function Bars({ seed }: { seed: number }) {
 export default function Projects({ items }: { items: ProjectItem[] }) {
   return (
     <section id="projects" className="pt-[64px] pb-4 border-t border-[var(--rule)]">
-      <p className="sec-n">05 / projects</p>
       <h2 className="sh">Projects</h2>
       {items.map((p, idx) => (
         <div key={p.id} className="grid gap-5 items-start py-5 border-b border-[var(--rule)] last:border-b-0"

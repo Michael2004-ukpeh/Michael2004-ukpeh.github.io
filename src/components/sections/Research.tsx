@@ -3,7 +3,6 @@ import type { ResearchItem } from '../../lib/types'
 export default function Research({ items }: { items: ResearchItem[] }) {
   return (
     <section id="research" className="pt-[64px] pb-4 border-t border-[var(--rule)]">
-      <p className="sec-n">03 / research</p>
       <h2 className="sh">Research</h2>
       {items.map(p => (
         <div key={p.id} className="grid gap-4 items-start py-5 border-b border-[var(--rule)] last:border-b-0"

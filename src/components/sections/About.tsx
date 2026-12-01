@@ -6,7 +6,6 @@ export default function About() {
 
   return (
     <section id="about" className="pt-[64px] pb-4 border-t border-[var(--rule)]">
-      <p className="sec-n">01 / about</p>
       <h2 className="sh">About</h2>
 
       {isAcad ? (

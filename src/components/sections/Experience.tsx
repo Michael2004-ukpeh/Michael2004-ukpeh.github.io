@@ -5,7 +5,6 @@ export default function Experience({ items }: { items: ExperienceItem[] }) {
   const { mode } = useMode()
   return (
     <section id="experience" className="pt-[64px] pb-4 border-t border-[var(--rule)]">
-      <p className="sec-n">04 / experience</p>
       <h2 className="sh">Experience</h2>
       {items.map(e => (
         <div key={e.id} className="py-6 border-b border-[var(--rule)] last:border-b-0">
