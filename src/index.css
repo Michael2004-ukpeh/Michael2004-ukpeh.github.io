@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300&family=IBM+Plex+Mono:wght@300;400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-mono: 'IBM Plex Mono', monospace;
+  --font-serif: 'Fraunces', Georgia, serif;
+}
+
+:root {
+  --bg:   #F7F6F3;
+  --bg2:  #EDECEA;
+  --bg3:  #E4E2DE;
+  --ink:  #1A1916;
+  --ink2: #4A4843;
+  --ink3: #9A9690;
+  --rule: #DDDAD5;
+  --hi:   #1D6FA4;
+  --hi2:  #1A7A5E;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-mono);
+  font-size: 13px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* section number */
+.sec-n {
+  font-family: var(--font-mono);
+  font-size: .52rem;
+  letter-spacing: .15em;
+  text-transform: uppercase;
+  color: var(--ink3);
+  margin: 0 0 .4rem;
+}
+
+/* section heading */
+.sh {
+  font-family: var(--font-serif);
+  font-weight: 300;
+  font-size: 1.35rem;
+  color: var(--ink);
+  margin: 0 0 1.4rem;
+  line-height: 1.2;
+}
+
+/* social chip */
+.soc {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+  font-size: .6rem;
+  letter-spacing: .06em;
+  color: var(--ink2);
+  text-decoration: none;
+  border: 1px solid var(--rule);
+  padding: .3rem .7rem;
+  border-radius: 2px;
+  transition: border-color .15s, color .15s;
+}
+.soc:hover { color: var(--hi); border-color: var(--hi); }
+
+@media (max-width: 600px) {
+  .nav-links { display: none; }
+}

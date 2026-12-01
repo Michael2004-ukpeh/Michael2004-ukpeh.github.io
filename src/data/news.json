@@ -1,0 +1,22 @@
+[
+  {
+    "date": "Oct 2026",
+    "text": "<strong>Accepted into ELAI</strong> — prestigious cohort for emerging leaders in AI.",
+    "acadOnly": false
+  },
+  {
+    "date": "Sep 2026",
+    "text": "PhD applications open for Fall 2027 — Berkeley, UCSD, UW, UMich, Stanford, UIUC, Cornell, Georgia Tech, UCLA, CU Boulder.",
+    "acadOnly": true
+  },
+  {
+    "date": "Jun 2026",
+    "text": "Published <strong>Multilingual AI Platforms</strong> in <a href='https://doi.org/10.51244/IJRSI.2026.13020077' style='color:var(--hi)'>IJRSI 2026</a>.",
+    "acadOnly": false
+  },
+  {
+    "date": "Jul 2025",
+    "text": "<strong>Best Graduating Student</strong> — highest CGPA in CS, University of Port Harcourt. First Class Honours, 4.51/5.0.",
+    "acadOnly": false
+  }
+]

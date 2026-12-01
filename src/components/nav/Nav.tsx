@@ -1,0 +1,64 @@
+import { useMode } from '../../lib/ModeContext'
+import type { Mode } from '../../lib/types'
+
+const links = [
+  { href: '#about',      label: 'about' },
+  { href: '#research',   label: 'research' },
+  { href: '#experience', label: 'experience' },
+  { href: '#projects',   label: 'projects' },
+  { href: '#writings',   label: 'writings' },
+  { href: '#news',       label: 'news' },
+]
+
+export default function Nav() {
+  const { mode, setMode } = useMode()
+
+  return (
+    <nav className="h-[52px] flex items-center justify-between px-7 sticky top-0 z-20 border-b border-[var(--rule)] backdrop-blur-sm"
+         style={{ background: 'rgba(247,246,243,.96)' }}>
+
+      <a href="#top" className="text-[.8rem] text-[var(--ink)] no-underline tracking-wide">
+        ~/<em className="not-italic text-[var(--hi)]">michael</em>
+      </a>
+
+      <ul className="nav-links flex items-center gap-1.5 list-none m-0 p-0">
+        {links.map(l => (
+          <li key={l.href}>
+            <a href={l.href}
+               className="text-[.62rem] tracking-wide text-[var(--ink2)] no-underline px-2 py-1 border border-transparent rounded-sm transition-all hover:text-[var(--ink)] hover:border-[var(--rule)]">
+              {l.label}
+            </a>
+          </li>
+        ))}
+
+        <li>
+          <div className="flex items-center border border-[var(--rule)] rounded-sm overflow-hidden bg-[var(--bg2)]">
+            {(['academia', 'industry'] as Mode[]).map((m, i) => (
+              <span key={m} className="contents">
+                {i === 1 && <div className="w-px h-4 bg-[var(--rule)]" />}
+                <button
+                  onClick={() => setMode(m)}
+                  className={[
+                    'text-[.6rem] tracking-widest lowercase px-3 py-1 border-none cursor-pointer font-mono transition-all',
+                    mode === m
+                      ? `bg-white shadow-sm ${m === 'academia' ? 'text-[var(--hi2)]' : 'text-[var(--hi)]'}`
+                      : 'bg-transparent text-[var(--ink3)]',
+                  ].join(' ')}
+                >
+                  {m}
+                </button>
+              </span>
+            ))}
+          </div>
+        </li>
+
+        <li>
+          <a href="/Michael_Ukpeh_CV.pdf" target="_blank" rel="noopener noreferrer"
+             className="text-[.62rem] tracking-wide px-2 py-1 border border-[var(--rule)] rounded-sm text-[var(--ink)] bg-[var(--bg2)] no-underline transition-all hover:border-[var(--hi)] hover:text-[var(--hi)]">
+            resume.pdf
+          </a>
+        </li>
+      </ul>
+    </nav>
+  )
+}

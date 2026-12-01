@@ -1,0 +1,74 @@
+[
+  {
+    "id": "elai",
+    "company": "ELAI — Emerging Leaders in AI",
+    "role": "Fellow",
+    "period": "Oct 2026 – Present",
+    "bullets": {
+      "academia": [
+        "Selected for prestigious cohort advancing AI leadership across Africa.",
+        "Engaging with research on responsible AI deployment in low-resource environments."
+      ],
+      "industry": [
+        "Selected for ELAI cohort; collaborating with AI practitioners across Africa.",
+        "Contributing to frameworks for responsible AI deployment at scale."
+      ]
+    }
+  },
+  {
+    "id": "condu-it",
+    "company": "Condu.it",
+    "role": "ML Systems Engineer",
+    "location": "Remote",
+    "period": "Jan 2026 – Present",
+    "bullets": {
+      "academia": [
+        "Designed and deployed CPU-only LLM inference pipeline (Whisper + Kokoro TTS + LLaMA) using ONNX Runtime; INT8 quantisation reduced latency 3×.",
+        "Built request scheduler applying SJF and FCFS strategies; empirical results feeding into preprint on LLM scheduling on commodity hardware.",
+        "Reduced cold-start latency by 40% through model caching and async prefetch."
+      ],
+      "industry": [
+        "Shipped production-grade CPU inference stack serving 10k+ users; zero GPU dependency.",
+        "Designed and implemented INT8-quantised Whisper ASR + Kokoro TTS pipeline with ONNX Runtime — 3× latency reduction over baseline.",
+        "Built LLM request scheduler (SJF/FCFS); 40% cold-start reduction via model caching."
+      ]
+    }
+  },
+  {
+    "id": "techhub",
+    "company": "TechHub Square",
+    "role": "Backend Engineer",
+    "location": "Port Harcourt, NG",
+    "period": "Jun 2024 – Dec 2025",
+    "bullets": {
+      "academia": [
+        "Led backend architecture for fintech platform (NestJS + PostgreSQL); served 5k+ users.",
+        "Designed multi-tenant microservices system with event-driven messaging (RabbitMQ).",
+        "Mentored two junior engineers; introduced code review workflow reducing bug rate by 30%."
+      ],
+      "industry": [
+        "Architected and shipped fintech backend (NestJS, PostgreSQL, RabbitMQ) handling 5k+ active users.",
+        "Designed multi-tenant microservices with async event-driven messaging; 99.9% uptime SLA.",
+        "Reduced production bug rate 30% by introducing structured code review and CI gates."
+      ]
+    }
+  },
+  {
+    "id": "diagnoai",
+    "company": "DiagnoAI",
+    "role": "Full-Stack Engineer (Co-founder)",
+    "period": "Sep 2023 – May 2024",
+    "bullets": {
+      "academia": [
+        "Co-founded AI health-triage startup; built Rust + Axum backend and React Native mobile app.",
+        "Integrated LLM-based symptom checker with RAG over clinical guidelines.",
+        "Presented at two university demo days; onboarded 200 beta users."
+      ],
+      "industry": [
+        "Co-founded and shipped AI health-triage app (Rust/Axum + React Native) from zero to 200 beta users.",
+        "Built LLM-powered symptom checker with RAG over clinical guidelines; latency under 800ms p99.",
+        "Led all technical decisions across backend, mobile, and ML pipeline."
+      ]
+    }
+  }
+]

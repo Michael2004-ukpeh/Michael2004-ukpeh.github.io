@@ -1,0 +1,42 @@
+[
+  {
+    "id": "llm-scheduler",
+    "status": "wip",
+    "title": "LLM Request Scheduler",
+    "description": "SJF and FCFS scheduling strategies for LLM inference on CPU. Benchmarks throughput, tail latency, and queue starvation across request distributions. Feeding into MLSys 2027 preprint.",
+    "stack": ["Rust", "Python", "ONNX Runtime", "Tokio"],
+    "link": { "label": "View on GitHub", "url": "https://github.com/Michael2004-ukpeh/llm-request-scheduler" }
+  },
+  {
+    "id": "onnx-whisper-bench",
+    "status": "wip",
+    "title": "ONNX Whisper CPU Benchmark",
+    "description": "Systematic benchmarking suite for Whisper INT8/FP16 quantisation via ONNX Runtime on commodity CPUs. Measures WER, RTF, and p50/p95/p99 latency.",
+    "stack": ["Python", "ONNX Runtime", "Whisper", "INT8 Quant."],
+    "link": { "label": "View on GitHub", "url": "https://github.com/Michael2004-ukpeh/onnx-whisper-cpu-bench" }
+  },
+  {
+    "id": "vllm-client",
+    "status": "archived",
+    "title": "vLLM Async Client",
+    "description": "Lightweight async Python client for vLLM's OpenAI-compatible API. Supports streaming, batching, and backpressure-aware request queuing.",
+    "stack": ["Python", "asyncio", "vLLM", "httpx"],
+    "link": { "label": "View on GitHub", "url": "https://github.com/Michael2004-ukpeh/vllm-client" }
+  },
+  {
+    "id": "diagnoai",
+    "status": "archived",
+    "title": "DiagnoAI",
+    "description": "AI health-triage platform with LLM-powered symptom checker. Rust/Axum REST backend, React Native mobile app, RAG over clinical guidelines. 200 beta users.",
+    "stack": ["Rust", "Axum", "React Native", "PostgreSQL"],
+    "link": { "label": "View on GitHub", "url": "https://github.com/Michael2004-ukpeh/DiagnoAI-Backend-rust" }
+  },
+  {
+    "id": "ml-playground",
+    "status": "wip",
+    "title": "ML Playground",
+    "description": "Personal sandbox for ML experiments: custom attention kernels, quantisation explorations, and reading-group implementations of key inference papers.",
+    "stack": ["Python", "PyTorch", "NumPy", "Jupyter"],
+    "link": { "label": "View on GitHub", "url": "https://github.com/Michael2004-ukpeh/ml-playground" }
+  }
+]

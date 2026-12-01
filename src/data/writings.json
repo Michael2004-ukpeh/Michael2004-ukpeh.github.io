@@ -1,0 +1,38 @@
+[
+  {
+    "id": "gpu-assumption",
+    "date": "Oct 2026",
+    "tag": "ML Systems",
+    "tagStyle": "ml",
+    "title": "Why Every LLM Inference Paper Assumes a GPU",
+    "excerpt": "Orca, PagedAttention, Sarathi-Serve — excellent. All assume an A100. What that costs 90% of deployments.",
+    "url": "#"
+  },
+  {
+    "id": "whisper-production",
+    "date": "Sep 2026",
+    "tag": "Systems",
+    "tagStyle": "sys",
+    "title": "ONNX Runtime on CPU: Deploying Whisper in Production",
+    "excerpt": "INT8 cut latency 3×, but the tail percentiles told a different story.",
+    "url": "#"
+  },
+  {
+    "id": "paged-attention",
+    "date": "Aug 2026",
+    "tag": "ML Systems",
+    "tagStyle": "ml",
+    "title": "Reading PagedAttention as a Backend Engineer",
+    "excerpt": "What the KV cache really is — for people who know queues, not kernels.",
+    "url": "#"
+  },
+  {
+    "id": "sjf-fcfs",
+    "date": "Jul 2026",
+    "tag": "Systems",
+    "tagStyle": "sys",
+    "title": "SJF vs FCFS for LLM Request Scheduling: Early Results",
+    "excerpt": "Short-job-first cuts tail latency on CPU — but defining \"short\" is harder than expected.",
+    "url": "#"
+  }
+]

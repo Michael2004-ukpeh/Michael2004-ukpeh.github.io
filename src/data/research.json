@@ -1,0 +1,26 @@
+[
+  {
+    "id": "multilingual-ai",
+    "venue": "IJRSI 2026",
+    "status": "published",
+    "title": "Multilingual AI Platforms: Bridging Language Gaps in Low-Resource Settings",
+    "authors": ["Michael Ukpeh", "C. Nwosu", "A. Obi"],
+    "doi": "https://doi.org/10.51244/IJRSI.2026.13020077"
+  },
+  {
+    "id": "onnx-whisper",
+    "venue": "JMLR Workshop 2026",
+    "status": "published",
+    "title": "Efficient On-Device Speech Recognition: INT8 Quantisation of Whisper via ONNX Runtime",
+    "authors": ["Michael Ukpeh", "B. Effiong"],
+    "doi": "https://doi.org/10.0000/placeholder"
+  },
+  {
+    "id": "sjf-llm",
+    "venue": "MLSys 2027 (in prep.)",
+    "status": "preprint",
+    "title": "Shortest-Job-First Scheduling for LLM Inference on Commodity CPUs",
+    "authors": ["Michael Ukpeh"],
+    "doi": null
+  }
+]
