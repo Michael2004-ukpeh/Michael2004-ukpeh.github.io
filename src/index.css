@@ -41,6 +41,23 @@ body {
   line-height: 1.2;
 }
 
-@media (max-width: 43.75rem) {
-  .nav-links { display: none; }
+/* ── Sidebar / responsive layout ── */
+:root { --sidebar-w: 14rem; }
+
+/* Desktop: sidebar visible, hamburger hidden */
+@media (min-width: 48rem) {
+  .sidebar-desktop { display: flex !important; }
+  .hamburger-btn   { display: none !important; }
+  .main-content    { margin-left: var(--sidebar-w) !important; }
+}
+
+/* Mobile: sidebar hidden, hamburger shown, full-width content */
+@media (max-width: 47.9375rem) {
+  .sidebar-desktop { display: none !important; }
+  .hamburger-btn   { display: flex !important; }
+  .main-content    {
+    margin-left: 0 !important;
+    padding: 0 1.25rem 4rem !important;
+    max-width: 100% !important;
+  }
 }

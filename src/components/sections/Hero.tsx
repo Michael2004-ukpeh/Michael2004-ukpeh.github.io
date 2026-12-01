@@ -38,7 +38,7 @@ export default function Hero() {
   const isAcad = mode === 'academia'
 
   return (
-    <section id="top" className="pt-28 pb-16">
+    <section id="top" className="pt-16 pb-16">
       <div className="flex gap-8 items-start">
 
         {/* Photo — left col */}
