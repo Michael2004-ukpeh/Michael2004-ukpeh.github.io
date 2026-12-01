@@ -42,7 +42,7 @@ export default function Hero() {
       <div className="flex gap-8 items-start">
 
         {/* Photo — left col */}
-        <div className="shrink-0 overflow-hidden" style={{ width: 200, height: 230, border: '1px solid var(--rule)' }}>
+        <div className="shrink-0 overflow-hidden" style={{ width: '12.5rem', height: '14.375rem', border: '0.0625rem solid var(--rule)' }}>
           <Avatar />
         </div>
 
@@ -50,7 +50,7 @@ export default function Hero() {
         <div className="flex-1 min-w-0">
           {/* Dashed name box — Jesse Paul signature */}
           <div className="mb-5 inline-block px-4 py-3"
-               style={{ border: '1.5px dashed var(--ink)', fontSize: 'clamp(1.1rem, 3vw, 1.6rem)',
+               style={{ border: '0.09375rem dashed var(--ink)', fontSize: 'clamp(1.1rem, 3vw, 1.6rem)',
                         fontWeight: 700, letterSpacing: '.04em', lineHeight: 1.1 }}>
             MICHAEL UKPEH
           </div>
@@ -93,7 +93,7 @@ export default function Hero() {
             <a href={isAcad ? '/cv-academic.pdf' : '/cv-dev.pdf'}
                download target="_blank" rel="noopener noreferrer"
                className="flex items-center gap-1.5 no-underline text-[.85rem]"
-               style={{ color: 'var(--ink)', borderBottom: '1px solid var(--ink)' }}>
+               style={{ color: 'var(--ink)', borderBottom: '0.0625rem solid var(--ink)' }}>
               My Resume
               <svg width="13" height="13" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24" strokeLinecap="round" strokeLinejoin="round">
                 <path d="M12 3v12M6 11l6 6 6-6M3 20h18"/>

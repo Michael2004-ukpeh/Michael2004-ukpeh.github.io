@@ -33,7 +33,7 @@ export default function WorkAndProjects({
               {p.link && (
                 <a href={p.link.url} target="_blank" rel="noopener noreferrer"
                    className="text-[.78rem] no-underline"
-                   style={{ color: 'var(--ink)', borderBottom: '1px solid var(--ink)' }}>
+                   style={{ color: 'var(--ink)', borderBottom: '0.0625rem solid var(--ink)' }}>
                   {p.link.label} ↗
                 </a>
               )}

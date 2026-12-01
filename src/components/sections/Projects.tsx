@@ -2,7 +2,7 @@ import type { ProjectItem } from '../../lib/types'
 
 export default function Projects({ items }: { items: ProjectItem[] }) {
   return (
-    <section id="projects" className="pt-[72px] pb-4 border-t border-[var(--rule)]">
+    <section id="projects" className="pt-[4.5rem] pb-4 border-t border-[var(--rule)]">
       <h2 className="sh">Projects</h2>
       <div>
         {items.map(p => (
@@ -12,7 +12,7 @@ export default function Projects({ items }: { items: ProjectItem[] }) {
             {p.link && (
               <a href={p.link.url} target="_blank" rel="noopener noreferrer"
                  className="text-[.85rem] text-[var(--ink)] no-underline"
-                 style={{ borderBottom: '1px solid var(--ink)' }}>
+                 style={{ borderBottom: '0.0625rem solid var(--ink)' }}>
                 {p.link.label} ↗
               </a>
             )}

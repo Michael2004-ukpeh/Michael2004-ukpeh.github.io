@@ -12,8 +12,8 @@ export default function News({ items }: { items: NewsItem[] }) {
       <div>
         {visible.map((n, i) => (
           <div key={i} className="grid gap-3 mb-4"
-               style={{ gridTemplateColumns: '100px 1fr', alignItems: 'start' }}>
-            <span className="text-[.82rem] font-bold" style={{ color: 'var(--ink)', paddingTop: '1px' }}>
+               style={{ gridTemplateColumns: '6.25rem 1fr', alignItems: 'start' }}>
+            <span className="text-[.82rem] font-bold" style={{ color: 'var(--ink)', paddingTop: '0.0625rem' }}>
               {n.date}:
             </span>
             <p className="text-[.88rem] leading-[1.75] m-0" style={{ color: 'var(--ink2)' }}

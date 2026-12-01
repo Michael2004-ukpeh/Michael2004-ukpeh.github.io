@@ -4,7 +4,7 @@ import type { ExperienceItem } from '../../lib/types'
 export default function Experience({ items }: { items: ExperienceItem[] }) {
   const { mode } = useMode()
   return (
-    <section id="experience" className="pt-[72px] pb-4 border-t border-[var(--rule)]">
+    <section id="experience" className="pt-[4.5rem] pb-4 border-t border-[var(--rule)]">
       <h2 className="sh">Work</h2>
       <div>
         {items.map(e => (
@@ -14,7 +14,7 @@ export default function Experience({ items }: { items: ExperienceItem[] }) {
               <span className="font-semibold text-[.95rem] text-[var(--ink)] shrink-0">
                 {e.role}, {e.company}
               </span>
-              <span className="flex-1 border-b border-dotted border-[var(--rule)] mx-1 mb-[3px] min-w-[16px]" />
+              <span className="flex-1 border-b border-dotted border-[var(--rule)] mx-1 mb-[0.1875rem] min-w-[1rem]" />
               <span className="text-[.82rem] text-[var(--ink3)] font-mono shrink-0 tabular-nums">{e.period}</span>
             </div>
             {/* One-line summary — first bullet */}

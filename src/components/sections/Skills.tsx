@@ -22,11 +22,11 @@ const rows = [
 
 export default function Skills() {
   return (
-    <section id="skills" className="pt-[64px] pb-4 border-t border-[var(--rule)]">
+    <section id="skills" className="pt-[4rem] pb-4 border-t border-[var(--rule)]">
       <h2 className="sh">Skills</h2>
       {rows.map(row => (
         <div key={row.label} className="grid gap-3 items-start py-3.5 border-b border-[var(--rule)] last:border-b-0"
-             style={{ gridTemplateColumns: '90px 1fr' }}>
+             style={{ gridTemplateColumns: '5.625rem 1fr' }}>
           <span className="text-[.6rem] tracking-[.1em] uppercase text-[var(--ink3)] pt-0.5">{row.label}</span>
           <div className="flex flex-wrap gap-1.5">
             {row.chips.map(c => (

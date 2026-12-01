@@ -20,7 +20,7 @@ export default function Nav() {
 
         {/* Initials */}
         <a href="#top"
-           className="w-7 h-7 rounded-full flex items-center justify-center no-underline shrink-0 mr-0.5"
+           className="w-[1.75rem] h-[1.75rem] rounded-full flex items-center justify-center no-underline shrink-0 mr-0.5"
            style={{ background: 'var(--ink)', color: '#fff', fontSize: '.68rem', fontWeight: 700, fontFamily: 'var(--font-mono)' }}>
           MU
         </a>
@@ -33,7 +33,7 @@ export default function Nav() {
           </a>
         ))}
 
-        <div className="w-px h-3.5 mx-1" style={{ background: 'var(--rule)' }} />
+        <div className="w-[0.0625rem] h-[0.875rem] mx-1" style={{ background: 'var(--rule)' }} />
 
         {/* acad / dev toggle — small */}
         {(['academia', 'industry'] as Mode[]).map(m => (
