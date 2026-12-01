@@ -12,25 +12,25 @@ export default function About() {
       {isAcad ? (
         <div className="space-y-4 text-[.9rem] text-[var(--ink2)] leading-[1.9]">
           <p>
-            I'm a software engineer and researcher based in Nigeria, applying to PhD programs in ML Systems for Fall 2027. My work focuses on making LLM inference efficient on hardware that most of the world actually has — commodity CPUs and constrained environments.
+            I'm a software engineer and researcher based in Nigeria. I build systems — schedulers, inference pipelines, event-driven backends — and I study the ones I build. My current research asks whether classical OS scheduling theory transfers to CPU-hosted LLM inference.
           </p>
           <p>
-            My current research, advised by Dr. Ugochi A. Okengwu at the University of Port Harcourt, asks whether classical OS scheduling theory transfers to CPU-hosted LLM inference. I built a Rust + Apache Kafka scheduler to measure this empirically: SJF improved throughput by 82% and reduced P50 latency by 65% over FCFS on the same hardware. A preprint was submitted to the MLForSys workshop at NeurIPS 2026 and is under revision.
+            Working with Dr. Ugochi A. Okengwu at the University of Port Harcourt, I built a Rust + Apache Kafka request scheduler to measure this empirically: SJF improved throughput by 82% and reduced P50 latency by 65% over FCFS on the same hardware. A preprint was submitted to the MLForSys workshop at NeurIPS 2026 and is under revision.
           </p>
           <p>
-            I graduated First Class Honours (4.51/5.00, Best in CS out of 114 graduates) from the University of Port Harcourt. I read operating systems, distributed systems, and ML systems papers and write for engineers who learned systems before they learned ML.
+            I graduated First Class Honours (4.51/5.00, Best in CS out of 114 graduates) from the University of Port Harcourt. I read OS, distributed systems, and inference papers and write for engineers who learned systems before they learned ML.
           </p>
         </div>
       ) : (
         <div className="space-y-4 text-[.9rem] text-[var(--ink2)] leading-[1.9]">
           <p>
-            Software engineer with a focus on ML systems and backend infrastructure. I build the layer between research models and real users — CPU inference pipelines, event-driven backends, and the systems plumbing that makes AI products work in production.
+            Software engineer based in Nigeria, focused on backend infrastructure and systems programming. I build things that run in production — inference pipelines, event-driven backends, APIs, and the internal tooling that makes teams move faster.
           </p>
           <p>
-            Recent work includes shipping CPU-only inference for Whisper ASR and Kokoro TTS with ONNX Runtime at STAI App, cutting deployment costs in low-resource settings, and building an AI content visibility tool at TechHub Square. Earlier: Solana smart contracts and payment infrastructure at Ivorypay.
+            Recent work: CPU-only inference for Whisper ASR and Kokoro TTS with ONNX Runtime at STAI App; an AI content visibility tool at TechHub Square; Solana payment infrastructure at Ivorypay. I've shipped across the stack in Rust, Python, and TypeScript.
           </p>
           <p>
-            First Class CS Honours (4.51/5.00, Best Graduating Student), University of Port Harcourt. Two published papers. I build in Rust, Python, and TypeScript.
+            First Class CS Honours (4.51/5.00, Best Graduating Student), University of Port Harcourt.
           </p>
         </div>
       )}

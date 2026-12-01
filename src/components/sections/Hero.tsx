@@ -7,7 +7,7 @@ export default function Hero() {
   return (
     <section id="top" className="pt-20 pb-14 border-b border-[var(--rule)]">
       <p className="font-mono text-[.65rem] tracking-[.2em] uppercase text-[var(--ink3)] mb-4">
-        {isAcad ? 'ml systems · phd applicant fall 2027' : 'software engineer · ml systems'}
+        {isAcad ? 'software engineer · researcher' : 'software engineer · systems & infrastructure'}
       </p>
 
       <h1 className="font-serif font-light leading-[1.05] text-[var(--ink)] mb-6"
@@ -18,8 +18,8 @@ export default function Hero() {
       <p className="font-mono text-[.95rem] text-[var(--ink2)] leading-[1.9] mb-8"
          style={{ maxWidth: '55ch' }}>
         {isAcad
-          ? 'I build inference systems that run where GPUs don\'t exist. My research asks whether classical scheduling theory — SJF, preemption, admission control — transfers to CPU-hosted LLM inference. Early results: SJF improves throughput by 82% and cuts P50 latency by 65% over FCFS.'
-          : 'Software engineer focused on ML systems and backend infrastructure. I ship CPU-only inference pipelines, event-driven backends, and the systems plumbing that makes AI products actually work in production.'}
+          ? 'I build inference systems that run where GPUs don\'t exist — schedulers, pipelines, and the low-level plumbing that makes language models usable on commodity hardware. I also do research: measuring whether classical OS scheduling theory transfers to CPU-hosted LLM inference.'
+          : 'Software engineer focused on backend infrastructure and systems programming. I ship production systems — inference pipelines, event-driven backends, APIs, and the plumbing that makes products actually scale.'}
       </p>
 
       <div className="flex flex-wrap gap-2.5">

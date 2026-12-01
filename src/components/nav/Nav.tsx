@@ -53,9 +53,10 @@ export default function Nav() {
         </li>
 
         <li>
-          <a href="/Michael_Ukpeh_CV.pdf" target="_blank" rel="noopener noreferrer"
+          <a href={mode === 'academia' ? '/cv-academic.pdf' : '/cv-dev.pdf'}
+             target="_blank" rel="noopener noreferrer"
              className="text-[.68rem] tracking-wide px-2.5 py-1.5 border border-[var(--rule)] rounded-sm text-[var(--ink)] bg-[var(--bg2)] no-underline transition-all hover:border-[var(--hi)] hover:text-[var(--hi)]">
-            resume.pdf
+            {mode === 'academia' ? 'cv — academic' : 'cv — dev'}
           </a>
         </li>
       </ul>

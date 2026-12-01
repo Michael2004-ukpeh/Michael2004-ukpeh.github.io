@@ -10,8 +10,8 @@ const LINKS = [
 export default function Contact() {
   const { mode } = useMode()
   const headline = mode === 'academia'
-    ? 'Interested in research collaboration, PhD opportunities, or just want to chat about ML systems?'
-    : 'Open to senior engineering roles and founding-team opportunities in ML infrastructure.'
+    ? 'Open to research collaboration, interesting problems, and conversations about systems and inference.'
+    : 'Open to senior engineering roles, founding-team opportunities, and interesting contracts.'
 
   return (
     <section id="contact" className="pt-[64px] pb-4 border-t border-[var(--rule)]">
