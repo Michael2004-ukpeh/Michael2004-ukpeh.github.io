@@ -19,14 +19,14 @@ export default function Impact() {
   const stats = mode === 'academia' ? academiaStats : industryStats
 
   return (
-    <section id="impact" className="pt-[52px] pb-3.5 border-t border-[var(--rule)]">
+    <section id="impact" className="pt-[64px] pb-4 border-t border-[var(--rule)]">
       <p className="sec-n">07 / impact</p>
       <h2 className="sh">Impact</h2>
       <div className="grid grid-cols-2 gap-px bg-[var(--rule)] border border-[var(--rule)]">
         {stats.map(s => (
-          <div key={s.label} className="bg-[var(--bg)] p-4">
-            <p className="font-mono text-[1.6rem] font-medium text-[var(--hi)] leading-none mb-1">{s.value}</p>
-            <p className="text-[.65rem] text-[var(--ink2)] leading-snug">{s.label}</p>
+          <div key={s.label} className="bg-[var(--bg2)] p-6">
+            <p className="font-mono text-[2.2rem] font-medium text-[var(--hi)] leading-none mb-2">{s.value}</p>
+            <p className="text-[.75rem] text-[var(--ink2)] leading-snug">{s.label}</p>
           </div>
         ))}
       </div>

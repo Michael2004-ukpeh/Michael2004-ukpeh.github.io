@@ -5,12 +5,12 @@ export default function About() {
   const isAcad = mode === 'academia'
 
   return (
-    <section id="about" className="pt-[52px] pb-3.5 border-t border-[var(--rule)]">
+    <section id="about" className="pt-[64px] pb-4 border-t border-[var(--rule)]">
       <p className="sec-n">01 / about</p>
       <h2 className="sh">About</h2>
 
       {isAcad ? (
-        <div className="space-y-3 text-[.78rem] text-[var(--ink2)] leading-[1.85]">
+        <div className="space-y-4 text-[.9rem] text-[var(--ink2)] leading-[1.9]">
           <p>
             I'm a software engineer and researcher based in Nigeria, applying to PhD programs in ML Systems for Fall 2027. My work focuses on making LLM inference efficient on hardware that most of the world actually has — commodity CPUs and constrained environments.
           </p>
@@ -22,7 +22,7 @@ export default function About() {
           </p>
         </div>
       ) : (
-        <div className="space-y-3 text-[.78rem] text-[var(--ink2)] leading-[1.85]">
+        <div className="space-y-4 text-[.9rem] text-[var(--ink2)] leading-[1.9]">
           <p>
             Software engineer with a focus on ML systems and backend infrastructure. I build the layer between research models and real users — CPU inference pipelines, event-driven backends, and the systems plumbing that makes AI products work in production.
           </p>
