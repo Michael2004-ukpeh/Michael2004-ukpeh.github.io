@@ -64,10 +64,10 @@ export default function Hero() {
           </h1>
 
           <p className="font-mono text-[.9rem] text-[var(--ink2)] leading-[1.9] mb-8"
-             style={{ maxWidth: '52ch' }}>
+             style={{ maxWidth: '44ch' }}>
             {isAcad
-              ? 'I build inference systems that run where GPUs don\'t exist — schedulers, pipelines, and the low-level plumbing that makes language models usable on commodity hardware. I also do research: measuring whether classical OS scheduling theory transfers to CPU-hosted LLM inference.'
-              : 'Software engineer focused on backend infrastructure and systems programming. I ship production systems — inference pipelines, event-driven backends, APIs, and the plumbing that makes products actually scale.'}
+              ? 'Building systems. Studying the ones I build.'
+              : 'Backend infrastructure. Systems programming. Ships.'}
           </p>
 
           <div className="flex flex-wrap gap-2.5">
