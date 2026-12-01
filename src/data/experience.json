@@ -1,73 +1,69 @@
 [
   {
-    "id": "elai",
-    "company": "ELAI — Emerging Leaders in AI",
-    "role": "Fellow",
-    "period": "Oct 2026 – Present",
-    "bullets": {
-      "academia": [
-        "Selected for prestigious cohort advancing AI leadership across Africa.",
-        "Engaging with research on responsible AI deployment in low-resource environments."
-      ],
-      "industry": [
-        "Selected for ELAI cohort; collaborating with AI practitioners across Africa.",
-        "Contributing to frameworks for responsible AI deployment at scale."
-      ]
-    }
-  },
-  {
-    "id": "condu-it",
-    "company": "Condu.it",
-    "role": "ML Systems Engineer",
-    "location": "Remote",
-    "period": "Jan 2026 – Present",
-    "bullets": {
-      "academia": [
-        "Designed and deployed CPU-only LLM inference pipeline (Whisper + Kokoro TTS + LLaMA) using ONNX Runtime; INT8 quantisation reduced latency 3×.",
-        "Built request scheduler applying SJF and FCFS strategies; empirical results feeding into preprint on LLM scheduling on commodity hardware.",
-        "Reduced cold-start latency by 40% through model caching and async prefetch."
-      ],
-      "industry": [
-        "Shipped production-grade CPU inference stack serving 10k+ users; zero GPU dependency.",
-        "Designed and implemented INT8-quantised Whisper ASR + Kokoro TTS pipeline with ONNX Runtime — 3× latency reduction over baseline.",
-        "Built LLM request scheduler (SJF/FCFS); 40% cold-start reduction via model caching."
-      ]
-    }
-  },
-  {
     "id": "techhub",
     "company": "TechHub Square",
-    "role": "Backend Engineer",
-    "location": "Port Harcourt, NG",
-    "period": "Jun 2024 – Dec 2025",
+    "role": "Software Engineer",
+    "location": "Port Harcourt, Nigeria",
+    "period": "Mar 2026 – Present",
     "bullets": {
       "academia": [
-        "Led backend architecture for fintech platform (NestJS + PostgreSQL); served 5k+ users.",
-        "Designed multi-tenant microservices system with event-driven messaging (RabbitMQ).",
-        "Mentored two junior engineers; introduced code review workflow reducing bug rate by 30%."
+        "Built an AI engine optimisation tool for website content, giving businesses insights into their visibility in LLM-generated content.",
+        "Built admin-facing systems for reporting and subscription tracking."
       ],
       "industry": [
-        "Architected and shipped fintech backend (NestJS, PostgreSQL, RabbitMQ) handling 5k+ active users.",
-        "Designed multi-tenant microservices with async event-driven messaging; 99.9% uptime SLA.",
-        "Reduced production bug rate 30% by introducing structured code review and CI gates."
+        "Built an AI engine optimisation tool for website content, giving businesses insights into their visibility in LLM-generated content.",
+        "Built admin-facing systems for reporting and subscription tracking."
       ]
     }
   },
   {
-    "id": "diagnoai",
-    "company": "DiagnoAI",
-    "role": "Full-Stack Engineer (Co-founder)",
-    "period": "Sep 2023 – May 2024",
+    "id": "stai",
+    "company": "STAI App",
+    "role": "Software Engineer",
+    "location": "Abuja, Nigeria",
+    "period": "Mar 2025 – Dec 2025",
     "bullets": {
       "academia": [
-        "Co-founded AI health-triage startup; built Rust + Axum backend and React Native mobile app.",
-        "Integrated LLM-based symptom checker with RAG over clinical guidelines.",
-        "Presented at two university demo days; onboarded 200 beta users."
+        "Built CPU-only inference for Whisper ASR and Kokoro TTS with ONNX Runtime and quantised ONNX models, replacing paid closed APIs and cutting deployment costs in low-resource settings.",
+        "Built backend services automating task suggestions in an AI productivity app.",
+        "Benchmarked Whisper speech recognition on CPU-only hardware with ONNX Runtime — results published as onnx-whisper-cpu-bench."
       ],
       "industry": [
-        "Co-founded and shipped AI health-triage app (Rust/Axum + React Native) from zero to 200 beta users.",
-        "Built LLM-powered symptom checker with RAG over clinical guidelines; latency under 800ms p99.",
-        "Led all technical decisions across backend, mobile, and ML pipeline."
+        "Shipped CPU-only inference stack (Whisper + Kokoro TTS) via ONNX Runtime with quantised models — zero GPU dependency, significant cost reduction over closed APIs.",
+        "Built backend services automating AI task suggestions; benchmarked and published Whisper CPU inference results as onnx-whisper-cpu-bench.",
+        "Replaced paid closed ASR/TTS APIs — cost savings directly improving accessibility in low-resource settings."
+      ]
+    }
+  },
+  {
+    "id": "skytrade",
+    "company": "SkyTrade",
+    "role": "Blockchain Engineer",
+    "location": "Delaware, USA (Remote)",
+    "period": "Jul 2024 – Aug 2024",
+    "bullets": {
+      "academia": [
+        "Built internal tooling and a Dockerised testing environment for digital assets, reducing development time by 40%."
+      ],
+      "industry": [
+        "Built internal tooling and a Dockerised testing environment for digital assets, reducing development time by 40%."
+      ]
+    }
+  },
+  {
+    "id": "renaissance",
+    "company": "Renaissance Innovation Labs",
+    "role": "Software Engineer Intern",
+    "location": "Port Harcourt, Nigeria",
+    "period": "Aug 2023 – Jan 2024",
+    "bullets": {
+      "academia": [
+        "Built event-driven backend systems using job queues and cron scheduling for long-running AI tasks, improving latency across products.",
+        "Integrated LLMs into an applicant tracking system for resume grading."
+      ],
+      "industry": [
+        "Built event-driven backend systems using job queues and cron scheduling for long-running AI tasks, improving latency across products.",
+        "Integrated LLMs into an applicant tracking system for resume grading."
       ]
     }
   }

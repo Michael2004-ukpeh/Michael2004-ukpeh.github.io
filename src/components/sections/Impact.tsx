@@ -1,17 +1,17 @@
 import { useMode } from '../../lib/ModeContext'
 
 const academiaStats = [
-  { value: '2',    label: 'Published papers' },
-  { value: '1',    label: 'Preprint in prep.' },
-  { value: '500+', label: 'OSS GitHub stars' },
-  { value: '3',    label: 'Prod. ML systems' },
+  { value: '2',   label: 'Published papers' },
+  { value: '1',   label: 'Preprint under revision' },
+  { value: '82%', label: 'Throughput gain — SJF over FCFS' },
+  { value: '65%', label: 'P50 latency reduction on CPU' },
 ]
 
 const industryStats = [
-  { value: '3',    label: 'Production ML systems shipped' },
-  { value: '500+', label: 'GitHub stars across OSS tools' },
-  { value: '10k+', label: 'Active users on shipped products' },
-  { value: '4',    label: 'Engineering teams collaborated with' },
+  { value: '82%', label: 'Throughput improvement — LLM scheduler' },
+  { value: '65%', label: 'P50 latency cut on CPU inference' },
+  { value: '40%', label: 'Dev-time reduction at SkyTrade' },
+  { value: '114', label: 'Graduates — ranked #1 in CS cohort' },
 ]
 
 export default function Impact() {

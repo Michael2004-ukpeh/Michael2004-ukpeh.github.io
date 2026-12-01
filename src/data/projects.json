@@ -3,40 +3,40 @@
     "id": "llm-scheduler",
     "status": "wip",
     "title": "LLM Request Scheduler",
-    "description": "SJF and FCFS scheduling strategies for LLM inference on CPU. Benchmarks throughput, tail latency, and queue starvation across request distributions. Feeding into MLSys 2027 preprint.",
-    "stack": ["Rust", "Python", "ONNX Runtime", "Tokio"],
+    "description": "Built in Rust with Apache Kafka to measure how scheduling policy affects CPU-hosted LLM inference. Compared FCFS vs SJF — SJF improved throughput by 82% and reduced P50 latency by 65%. Results feeding into NeurIPS MLForSys preprint.",
+    "stack": ["Rust", "Apache Kafka", "ONNX Runtime", "Python"],
     "link": { "label": "View on GitHub", "url": "https://github.com/Michael2004-ukpeh/llm-request-scheduler" }
   },
   {
     "id": "onnx-whisper-bench",
     "status": "wip",
-    "title": "ONNX Whisper CPU Benchmark",
-    "description": "Systematic benchmarking suite for Whisper INT8/FP16 quantisation via ONNX Runtime on commodity CPUs. Measures WER, RTF, and p50/p95/p99 latency.",
+    "title": "onnx-whisper-cpu-bench",
+    "description": "Benchmarking suite for Whisper speech recognition inference on CPU-only hardware using ONNX Runtime with quantised models. Measures WER, RTF, and latency percentiles across quantisation levels.",
     "stack": ["Python", "ONNX Runtime", "Whisper", "INT8 Quant."],
     "link": { "label": "View on GitHub", "url": "https://github.com/Michael2004-ukpeh/onnx-whisper-cpu-bench" }
   },
   {
-    "id": "vllm-client",
+    "id": "agiliter",
     "status": "archived",
-    "title": "vLLM Async Client",
-    "description": "Lightweight async Python client for vLLM's OpenAI-compatible API. Supports streaming, batching, and backpressure-aware request queuing.",
-    "stack": ["Python", "asyncio", "vLLM", "httpx"],
-    "link": { "label": "View on GitHub", "url": "https://github.com/Michael2004-ukpeh/vllm-client" }
+    "title": "Agiliter (Obreal Incubator)",
+    "description": "Backend services for a multilingual AI platform giving young founders in Sub-Saharan Africa structured pathways to develop their businesses. Co-investigated with Dr. Ugochi A. Okengwu — resulted in IJRSI 2026 publication.",
+    "stack": ["Python", "PostgreSQL", "LLMs", "Docker"],
+    "link": null
   },
   {
-    "id": "diagnoai",
+    "id": "result-system",
     "status": "archived",
-    "title": "DiagnoAI",
-    "description": "AI health-triage platform with LLM-powered symptom checker. Rust/Axum REST backend, React Native mobile app, RAG over clinical guidelines. 200 beta users.",
-    "stack": ["Rust", "Axum", "React Native", "PostgreSQL"],
-    "link": { "label": "View on GitHub", "url": "https://github.com/Michael2004-ukpeh/DiagnoAI-Backend-rust" }
+    "title": "Student Result Management System",
+    "description": "Decoupled a rule-based spreadsheet-parsing engine from transactional database services to prevent database lockups from batch uploads. Async backend in Express.js scaling to thousands of student records. Published in IJIRD 2025.",
+    "stack": ["Express.js", "PostgreSQL", "Node.js"],
+    "link": null
   },
   {
-    "id": "ml-playground",
-    "status": "wip",
-    "title": "ML Playground",
-    "description": "Personal sandbox for ML experiments: custom attention kernels, quantisation explorations, and reading-group implementations of key inference papers.",
-    "stack": ["Python", "PyTorch", "NumPy", "Jupyter"],
-    "link": { "label": "View on GitHub", "url": "https://github.com/Michael2004-ukpeh/ml-playground" }
+    "id": "ivorypay",
+    "status": "archived",
+    "title": "Ivorypay Solana SDK",
+    "description": "TypeScript library and REST APIs on Solana for a cryptocurrency payment gateway, along with the smart contracts that powered it. Built as founding blockchain engineer.",
+    "stack": ["TypeScript", "Solana", "Smart Contracts", "REST"],
+    "link": null
   }
 ]

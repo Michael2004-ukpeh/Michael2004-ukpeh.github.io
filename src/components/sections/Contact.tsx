@@ -3,7 +3,7 @@ import { useMode } from '../../lib/ModeContext'
 const LINKS = [
   { label: 'Email',    href: 'mailto:marcelukpeh@gmail.com',          display: 'marcelukpeh@gmail.com' },
   { label: 'GitHub',   href: 'https://github.com/Michael2004-ukpeh',  display: 'github.com/Michael2004-ukpeh' },
-  { label: 'LinkedIn', href: 'https://linkedin.com/in/michaelukpeh',  display: 'linkedin.com/in/michaelukpeh' },
+  { label: 'LinkedIn', href: 'https://linkedin.com/in/michael-ukpeh-a732341a6',  display: 'linkedin.com/in/michael-ukpeh' },
   { label: 'CV',       href: '/Michael_Ukpeh_CV.pdf',                 display: 'Download CV (PDF)' },
 ]
 

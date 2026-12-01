@@ -1,17 +1,20 @@
 const rows = [
-  { label: 'Inference', chips: [
-    { label: 'ONNX Runtime', hi: true }, { label: 'INT8/FP16 Quant.', hi: true },
-    { label: 'Whisper ASR' }, { label: 'Kokoro TTS' }, { label: 'vLLM (reading)' },
-  ]},
-  { label: 'Systems', chips: [
+  { label: 'Languages', chips: [
     { label: 'Rust', hi: true }, { label: 'Python', hi: true },
-    { label: 'TypeScript' }, { label: 'Axum' }, { label: 'NestJS' }, { label: 'Docker' },
+    { label: 'TypeScript', hi: true }, { label: 'Go' },
   ]},
-  { label: 'Infra', chips: [
-    { label: 'AWS' }, { label: 'Azure' }, { label: 'PostgreSQL' }, { label: 'MongoDB' },
+  { label: 'ML / Infra', chips: [
+    { label: 'ONNX Runtime', hi: true }, { label: 'Apache Kafka', hi: true },
+    { label: 'PyTorch' }, { label: 'Docker' }, { label: 'Kubernetes' },
+  ]},
+  { label: 'Backend', chips: [
+    { label: 'PostgreSQL' }, { label: 'MongoDB' }, { label: 'Express.js' }, { label: 'NestJS' },
+  ]},
+  { label: 'Cloud', chips: [
+    { label: 'AWS' }, { label: 'Azure' }, { label: 'Git' }, { label: 'Jupyter' },
   ]},
   { label: 'Blockchain', chips: [
-    { label: 'Solana' }, { label: 'Smart Contracts' }, { label: 'Compressed NFTs' },
+    { label: 'Solana' }, { label: 'Smart Contracts' }, { label: 'TypeScript SDK' },
   ]},
 ]
 

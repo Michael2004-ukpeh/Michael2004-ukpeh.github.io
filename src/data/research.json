@@ -1,26 +1,26 @@
 [
   {
+    "id": "scheduling-policy",
+    "venue": "In revision",
+    "status": "preprint",
+    "title": "Does Scheduling Policy Matter? A Measurement Study of LLM Inference Scheduling on CPU-Constrained Hardware",
+    "authors": ["Michael Ukpeh", "Ugochi A. Okengwu"],
+    "doi": null
+  },
+  {
     "id": "multilingual-ai",
     "venue": "IJRSI 2026",
     "status": "published",
-    "title": "Multilingual AI Platforms: Bridging Language Gaps in Low-Resource Settings",
-    "authors": ["Michael Ukpeh", "C. Nwosu", "A. Obi"],
+    "title": "A Systematic Review of Multilingual Artificial Intelligence Platforms and their Impact on Cross-Regional Collaboration and Startup Development among Young Graduate Entrepreneurs",
+    "authors": ["Nsikak Thompson", "Chidera Johnson", "Michael Ukpeh", "Ugochi A. Okengwu"],
     "doi": "https://doi.org/10.51244/IJRSI.2026.13020077"
   },
   {
-    "id": "onnx-whisper",
-    "venue": "JMLR Workshop 2026",
+    "id": "result-management",
+    "venue": "IJIRD 2025",
     "status": "published",
-    "title": "Efficient On-Device Speech Recognition: INT8 Quantisation of Whisper via ONNX Runtime",
-    "authors": ["Michael Ukpeh", "B. Effiong"],
-    "doi": "https://doi.org/10.0000/placeholder"
-  },
-  {
-    "id": "sjf-llm",
-    "venue": "MLSys 2027 (in prep.)",
-    "status": "preprint",
-    "title": "Shortest-Job-First Scheduling for LLM Inference on Commodity CPUs",
-    "authors": ["Michael Ukpeh"],
-    "doi": null
+    "title": "A Student Result Management System",
+    "authors": ["Nsikak Thompson", "Chidera Johnson", "Michael Ukpeh", "Ugochi Okengwu"],
+    "doi": "https://doi.org/10.24940/ijird/2025/v14/i11/OCT25023"
   }
 ]

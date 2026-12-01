@@ -7,7 +7,7 @@ export default function Hero() {
   return (
     <section id="top" className="pt-16 pb-10 border-b border-[var(--rule)]">
       <p className="font-mono text-[.6rem] tracking-[.18em] uppercase text-[var(--ink3)] mb-3">
-        {isAcad ? 'ml systems · phd applicant fall 2027' : 'ml systems engineer · available 2027'}
+        {isAcad ? 'ml systems · phd applicant fall 2027' : 'software engineer · ml systems'}
       </p>
 
       <h1 className="font-serif font-light text-[2.6rem] leading-[1.1] text-[var(--ink)] mb-4">
@@ -16,22 +16,17 @@ export default function Hero() {
 
       <p className="text-[.84rem] text-[var(--ink2)] leading-[1.85] max-w-[42ch] mb-6">
         {isAcad
-          ? 'I build inference systems that run where GPUs don\'t exist. My research sits at the intersection of scheduling theory and LLM serving — asking how classical OS ideas (SJF, preemption, admission control) transfer to the new bottlenecks of transformer inference.'
-          : 'I ship ML systems that work in the real world — no A100s, no unlimited budgets. INT8-quantised pipelines, CPU inference at scale, and the systems plumbing that makes models actually usable.'}
+          ? 'I build inference systems that run where GPUs don\'t exist. My research asks whether classical scheduling theory — SJF, preemption, admission control — transfers to CPU-hosted LLM inference. Early results: SJF improves throughput by 82% and cuts P50 latency by 65% over FCFS.'
+          : 'Software engineer focused on ML systems and backend infrastructure. I ship CPU-only inference pipelines, event-driven backends, and the systems plumbing that makes AI products actually work in production.'}
       </p>
 
       <div className="flex flex-wrap gap-2">
         <a href="https://github.com/Michael2004-ukpeh" target="_blank" rel="noopener noreferrer" className="soc">
           GitHub
         </a>
-        <a href="https://linkedin.com/in/michaelukpeh" target="_blank" rel="noopener noreferrer" className="soc">
+        <a href="https://linkedin.com/in/michael-ukpeh-a732341a6" target="_blank" rel="noopener noreferrer" className="soc">
           LinkedIn
         </a>
-        {isAcad && (
-          <a href="https://scholar.google.com" target="_blank" rel="noopener noreferrer" className="soc">
-            Scholar
-          </a>
-        )}
         <a href="mailto:marcelukpeh@gmail.com" className="soc">
           Email
         </a>
