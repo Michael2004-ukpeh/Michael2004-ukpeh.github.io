@@ -24,23 +24,23 @@ function Avatar() {
     <svg viewBox="0 0 120 140" fill="none" xmlns="http://www.w3.org/2000/svg"
          style={{ width: '100%', height: '100%' }}>
       {/* head */}
-      <ellipse cx="60" cy="48" rx="28" ry="32" stroke="var(--ink3)" strokeWidth="1.5" fill="none"/>
+      <ellipse cx="60" cy="48" rx="28" ry="32" stroke="var(--ink2)" strokeWidth="1.5" fill="none"/>
       {/* neck + shoulders */}
       <path d="M44 76 Q40 90 20 102 Q40 110 60 112 Q80 110 100 102 Q80 90 76 76"
-            stroke="var(--ink3)" strokeWidth="1.5" fill="none" strokeLinejoin="round"/>
+            stroke="var(--ink2)" strokeWidth="1.5" fill="none" strokeLinejoin="round"/>
       {/* eyes */}
-      <ellipse cx="49" cy="46" rx="4" ry="4.5" stroke="var(--ink3)" strokeWidth="1.2" fill="none"/>
-      <ellipse cx="71" cy="46" rx="4" ry="4.5" stroke="var(--ink3)" strokeWidth="1.2" fill="none"/>
+      <ellipse cx="49" cy="46" rx="4" ry="4.5" stroke="var(--ink2)" strokeWidth="1.2" fill="none"/>
+      <ellipse cx="71" cy="46" rx="4" ry="4.5" stroke="var(--ink2)" strokeWidth="1.2" fill="none"/>
       {/* pupils */}
-      <circle cx="50" cy="47" r="1.5" fill="var(--ink3)"/>
-      <circle cx="72" cy="47" r="1.5" fill="var(--ink3)"/>
+      <circle cx="50" cy="47" r="1.5" fill="var(--ink2)"/>
+      <circle cx="72" cy="47" r="1.5" fill="var(--ink2)"/>
       {/* nose */}
-      <path d="M60 52 Q57 60 54 62 Q60 64 66 62 Q63 60 60 52" stroke="var(--ink3)" strokeWidth="1.1" fill="none"/>
+      <path d="M60 52 Q57 60 54 62 Q60 64 66 62 Q63 60 60 52" stroke="var(--ink2)" strokeWidth="1.1" fill="none"/>
       {/* mouth */}
-      <path d="M50 70 Q55 74 60 74 Q65 74 70 70" stroke="var(--ink3)" strokeWidth="1.3" fill="none" strokeLinecap="round"/>
+      <path d="M50 70 Q55 74 60 74 Q65 74 70 70" stroke="var(--ink2)" strokeWidth="1.3" fill="none" strokeLinecap="round"/>
       {/* brow */}
-      <path d="M43 40 Q49 37 55 39" stroke="var(--ink3)" strokeWidth="1.1" fill="none" strokeLinecap="round"/>
-      <path d="M65 39 Q71 37 77 40" stroke="var(--ink3)" strokeWidth="1.1" fill="none" strokeLinecap="round"/>
+      <path d="M43 40 Q49 37 55 39" stroke="var(--ink2)" strokeWidth="1.1" fill="none" strokeLinecap="round"/>
+      <path d="M65 39 Q71 37 77 40" stroke="var(--ink2)" strokeWidth="1.1" fill="none" strokeLinecap="round"/>
     </svg>
   )
 }

@@ -1,22 +1,23 @@
-@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400&family=IBM+Plex+Mono:wght@300;400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Inter:wght@300;400;500&family=IBM+Plex+Mono:wght@400;500&display=swap');
 @import "tailwindcss";
 
 @theme {
   --font-mono: 'IBM Plex Mono', monospace;
   --font-serif: 'Fraunces', Georgia, serif;
+  --font-sans:  'Inter', system-ui, sans-serif;
 }
 
 :root {
-  /* dark scholarly palette */
-  --bg:   #0F1117;
-  --bg2:  #161B27;
-  --bg3:  #1E2535;
-  --ink:  #E8E6E0;
-  --ink2: #A8A49C;
-  --ink3: #5C5A56;
-  --rule: #252B3A;
-  --hi:   #7EB8D4;   /* muted sky — links & accents */
-  --hi2:  #6BBFA0;   /* teal — academia toggle */
+  /* warm light palette — easy on the eyes */
+  --bg:   #FAFAF8;   /* warm near-white */
+  --bg2:  #F2F0EC;   /* slightly deeper warm */
+  --bg3:  #E8E5DF;   /* input / chip bg */
+  --ink:  #1A1816;   /* near-black warm */
+  --ink2: #4A4844;   /* mid text */
+  --ink3: #9A9690;   /* muted / labels */
+  --rule: #DDD9D3;   /* dividers */
+  --hi:   #2563EB;   /* strong blue — links & accents */
+  --hi2:  #0D9488;   /* teal — academia toggle */
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -25,9 +26,9 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--ink);
-  font-family: var(--font-mono);
-  font-size: 15px;
-  line-height: 1.65;
+  font-family: var(--font-sans);
+  font-size: 15.5px;
+  line-height: 1.7;
   -webkit-font-smoothing: antialiased;
 }
 
