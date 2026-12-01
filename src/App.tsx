@@ -19,7 +19,7 @@ export default function App() {
   return (
     <ModeProvider>
       <Nav />
-      <main style={{ maxWidth: 860, margin: '0 auto', padding: '0 36px 100px' }}>
+      <main style={{ maxWidth: 1100, margin: '0 auto', padding: '0 64px 100px' }}>
         <Hero />
         <News items={newsData as NewsItem[]} />
         <WorkAndProjects
