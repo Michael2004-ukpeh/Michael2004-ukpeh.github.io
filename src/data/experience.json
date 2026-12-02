@@ -36,23 +36,6 @@
     }
   },
   {
-    "id": "ivorypay",
-    "company": "IvoryPay",
-    "role": "Founding Blockchain Engineer",
-    "location": "Lagos, Nigeria",
-    "period": "May 2022 – Aug 2023",
-    "bullets": {
-      "academia": [
-        "Built and maintained the Web3 TypeScript library for a cryptocurrency payment gateway on Solana, exposing robust REST APIs for seamless integration.",
-        "Authored Solana Smart Contracts powering crypto payment settlement at scale."
-      ],
-      "industry": [
-        "Built the Web3 TypeScript library and REST API layer for a Solana-based crypto payment gateway — first production engineer on the stack.",
-        "Authored Solana Smart Contracts powering crypto payment settlement at scale."
-      ]
-    }
-  },
-  {
     "id": "skytrade",
     "company": "SkyTrade",
     "role": "Blockchain Engineer",
@@ -81,6 +64,23 @@
       "industry": [
         "Built event-driven backend systems using job queues and cron scheduling for long-running AI tasks, improving latency across products.",
         "Integrated LLMs into an applicant tracking system for resume grading."
+      ]
+    }
+  },
+  {
+    "id": "ivorypay",
+    "company": "IvoryPay",
+    "role": "Founding Blockchain Engineer",
+    "location": "Lagos, Nigeria",
+    "period": "May 2022 – Aug 2023",
+    "bullets": {
+      "academia": [
+        "Built and maintained the Web3 TypeScript library for a cryptocurrency payment gateway on Solana, exposing robust REST APIs for seamless integration.",
+        "Authored Solana Smart Contracts powering crypto payment settlement at scale."
+      ],
+      "industry": [
+        "Built the Web3 TypeScript library and REST API layer for a Solana-based crypto payment gateway — first production engineer on the stack.",
+        "Authored Solana Smart Contracts powering crypto payment settlement at scale."
       ]
     }
   }
