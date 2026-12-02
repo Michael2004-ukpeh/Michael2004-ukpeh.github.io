@@ -1,11 +1,8 @@
-import { useMode } from '../../lib/ModeContext'
 import type { ExperienceItem, ProjectItem } from '../../lib/types'
 
 export default function WorkAndProjects({
   experience, projects
 }: { experience: ExperienceItem[]; projects: ProjectItem[] }) {
-  const { mode } = useMode()
-
   return (
     <section id="experience" className="pt-12 pb-4 border-t border-[var(--rule)]">
       <div className="grid gap-10" style={{ gridTemplateColumns: '1fr 1fr' }}>
