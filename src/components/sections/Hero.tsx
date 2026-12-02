@@ -39,10 +39,10 @@ export default function Hero() {
 
   return (
     <section id="top" className="pt-16 pb-16">
-      <div className="flex gap-8 items-start">
+      <div className="flex gap-8 items-start" style={{ flexWrap: 'wrap' }}>
 
         {/* Photo — left col */}
-        <div className="shrink-0 overflow-hidden" style={{ width: '12.5rem', height: '14.375rem', border: '0.0625rem solid var(--rule)' }}>
+        <div className="hero-photo shrink-0 overflow-hidden" style={{ width: '12.5rem', height: '14.375rem', border: '0.0625rem solid var(--rule)' }}>
           <Avatar />
         </div>
 

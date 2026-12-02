@@ -5,7 +5,7 @@ export default function WorkAndProjects({
 }: { experience: ExperienceItem[]; projects: ProjectItem[] }) {
   return (
     <section id="experience" className="pt-12 pb-4 border-t border-[var(--rule)]">
-      <div className="grid gap-10" style={{ gridTemplateColumns: '1fr 1fr' }}>
+      <div className="grid gap-10 work-projects-grid">
 
         {/* Work column */}
         <div>

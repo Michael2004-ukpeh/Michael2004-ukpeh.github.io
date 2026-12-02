@@ -60,4 +60,20 @@ body {
     padding: 0 1.25rem 4rem !important;
     max-width: 100% !important;
   }
+  /* Hero photo full-width on mobile */
+  .hero-photo {
+    width: 100% !important;
+    height: 10rem !important;
+  }
+  /* Work+Projects stack to single column */
+  .work-projects-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* Desktop: work+projects two columns */
+@media (min-width: 48rem) {
+  .work-projects-grid {
+    grid-template-columns: 1fr 1fr;
+  }
 }
