@@ -19,7 +19,7 @@ export default function Impact() {
   const stats = mode === 'academia' ? academiaStats : industryStats
 
   return (
-    <section id="impact" className="pt-[64px] pb-4 border-t border-[var(--rule)]">
+    <section id="impact" className="pt-10 pb-4 border-t border-[var(--rule)]">
       <p className="sec-n">07 / impact</p>
       <h2 className="sh">Impact</h2>
       <div className="grid grid-cols-2 gap-px bg-[var(--rule)] border border-[var(--rule)]">

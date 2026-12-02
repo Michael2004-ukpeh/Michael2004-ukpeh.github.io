@@ -7,7 +7,7 @@ export default function Contact() {
     : "Let's build something that has to stay up."
 
   return (
-    <section id="contact" className="pt-[4.5rem] pb-[4rem] border-t border-[var(--rule)]">
+    <section id="contact" className="pt-10 pb-10 border-t border-[var(--rule)]">
       <h2 className="font-sans leading-[1.1] text-[var(--ink)] mb-8"
           style={{ fontSize: 'clamp(2rem, 5vw, 3rem)', fontWeight: 700, letterSpacing: '-0.02em', maxWidth: '14ch' }}>
         {headline}

@@ -4,7 +4,7 @@ import type { ExperienceItem } from '../../lib/types'
 export default function Experience({ items }: { items: ExperienceItem[] }) {
   const { mode } = useMode()
   return (
-    <section id="experience" className="pt-[4.5rem] pb-4 border-t border-[var(--rule)]">
+    <section id="experience" className="pt-10 pb-4 border-t border-[var(--rule)]">
       <h2 className="sh">Work</h2>
       <div>
         {items.map(e => (

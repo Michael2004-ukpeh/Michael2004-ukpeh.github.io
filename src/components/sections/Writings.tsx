@@ -2,7 +2,7 @@ import type { WritingItem } from '../../lib/types'
 
 export default function Writings({ items }: { items: WritingItem[] }) {
   return (
-    <section id="writings" className="pt-[64px] pb-4 border-t border-[var(--rule)]">
+    <section id="writings" className="pt-10 pb-4 border-t border-[var(--rule)]">
       <p className="sec-n">06 / writings</p>
       <h2 className="sh">Writings</h2>
       {items.map(w => (

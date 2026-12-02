@@ -7,7 +7,7 @@ export default function News({ items }: { items: NewsItem[] }) {
   if (!visible.length) return null
 
   return (
-    <section id="news" className="pt-12 pb-4 border-t border-[var(--rule)]">
+    <section id="news" className="pt-10 pb-4 border-t border-[var(--rule)]">
       <h2 className="sh">News</h2>
       <div>
         {visible.map((n, i) => (

@@ -5,7 +5,7 @@ export default function About() {
   const isAcad = mode === 'academia'
 
   return (
-    <section id="about" className="pt-12 pb-4 border-t border-[var(--rule)]">
+    <section id="about" className="pt-10 pb-4 border-t border-[var(--rule)]">
       <h2 className="sh">About</h2>
       <div className="text-[.9rem] leading-[1.9]" style={{ color: 'var(--ink2)', maxWidth: '60ch' }}>
         {isAcad ? (
