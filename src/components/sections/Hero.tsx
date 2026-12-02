@@ -62,7 +62,7 @@ export default function Hero() {
           </p>
 
           {/* Links row — icon links left, Resume PDF right */}
-          <div className="flex items-center justify-between gap-4">
+          <div className="flex items-center gap-6">
             <div className="flex items-center gap-4">
               {/* LinkedIn */}
               <a href="https://linkedin.com/in/michael-ukpeh-a732341a6" target="_blank" rel="noopener noreferrer"
