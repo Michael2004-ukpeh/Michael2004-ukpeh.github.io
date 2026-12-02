@@ -1,7 +1,7 @@
 import { useMode } from '../../lib/ModeContext'
 import { useState } from 'react'
 
-const HAS_PHOTO = false
+const HAS_PHOTO = true
 
 function Avatar() {
   const [err, setErr] = useState(false)
