@@ -85,7 +85,7 @@ export default function Hero() {
               </a>
             </div>
 
-            <a href={isAcad ? '/cv-academic.pdf' : '/cv-dev.pdf'}
+            <a href={isAcad ? '/Michael_Ukpeh_CV_Academic.pdf' : '/Michael_Ukpeh_CV_Dev.pdf'}
                download target="_blank" rel="noopener noreferrer"
                style={{
                  display: 'flex', alignItems: 'center', gap: '.4rem',
