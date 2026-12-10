@@ -1,20 +1,10 @@
-import { useMode } from '../../lib/ModeContext'
-
 export default function Contact() {
-  const { mode } = useMode()
-  const headline = mode === 'academia'
-    ? "Let's work on something worth publishing."
-    : "Let's build something that has to stay up."
-
   return (
     <section id="contact" className="pt-10 pb-10 border-t border-[var(--rule)]">
-      <h2 className="font-sans leading-[1.1] text-[var(--ink)] mb-8"
-          style={{ fontSize: 'clamp(2rem, 5vw, 3rem)', fontWeight: 700, letterSpacing: '-0.02em', maxWidth: '14ch' }}>
-        {headline}
-      </h2>
+      <h2 className="sh">Contact</h2>
 
       {/* Icon links */}
-      <div className="flex gap-5 items-center mb-16">
+      <div className="flex gap-5 items-center mb-10">
         <a href="mailto:marcelukpeh@gmail.com" title="Email"
            className="text-[var(--ink3)] no-underline hover:text-[var(--ink)] transition-colors">
           <svg width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.6" viewBox="0 0 24 24">
