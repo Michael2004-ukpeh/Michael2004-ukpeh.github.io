@@ -86,7 +86,7 @@ export default function Hero() {
             </div>
 
             <a href={isAcad ? '/Michael_Ukpeh_CV_Academic.pdf' : '/Michael_Ukpeh_CV_Dev.pdf'}
-               download target="_blank" rel="noopener noreferrer"
+               target="_blank" rel="noopener noreferrer"
                style={{
                  display: 'flex', alignItems: 'center', gap: '.4rem',
                  color: 'var(--ink)', textDecoration: 'none',
@@ -95,7 +95,7 @@ export default function Hero() {
               My Resume
               <svg width="13" height="13" fill="none" stroke="currentColor" strokeWidth="1.8"
                    viewBox="0 0 24 24" strokeLinecap="round" strokeLinejoin="round">
-                <path d="M12 3v12M6 11l6 6 6-6M3 20h18"/>
+                <path d="M7 17 17 7M8 7h9v9"/>
               </svg>
               <span style={{ fontSize: '.72rem', color: 'var(--ink3)' }}>PDF</span>
             </a>
