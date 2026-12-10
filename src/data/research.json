@@ -1,8 +1,8 @@
 [
   {
     "id": "scheduling-policy",
-    "venue": "In revision",
-    "status": "preprint",
+    "venue": "Under revision",
+    "status": "in-revision",
     "title": "Does Scheduling Policy Matter? A Measurement Study of LLM Inference Scheduling on CPU-Constrained Hardware",
     "authors": ["Michael Ukpeh", "Ugochi A. Okengwu"],
     "doi": null
@@ -20,7 +20,7 @@
     "venue": "IJIRD 2025",
     "status": "published",
     "title": "A Student Result Management System",
-    "authors": ["Nsikak Thompson", "Chidera Johnson", "Michael Ukpeh", "Ugochi Okengwu"],
+    "authors": ["Nsikak Thompson", "Ugochi A. Okengwu", "Chigoziri B. Marcus", "Michael D. Ukpeh", "et al."],
     "doi": "https://doi.org/10.24940/ijird/2025/v14/i11/OCT25023"
   }
 ]

@@ -3,7 +3,7 @@ export type Mode = 'academia' | 'industry'
 export interface ResearchItem {
   id: string
   venue: string
-  status: 'published' | 'preprint'
+  status: 'published' | 'in-revision'
   title: string
   authors: string[]
   doi: string | null

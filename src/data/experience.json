@@ -4,14 +4,14 @@
     "company": "TechHub Square",
     "role": "Software Engineer",
     "location": "Port Harcourt, Nigeria",
-    "period": "Mar 2026 – Present",
+    "period": "Mar 2026 – Jun 2026",
     "bullets": {
       "academia": [
-        "Built an AI engine optimisation tool for website content, giving businesses insights into their visibility in LLM-generated content.",
+        "Built a generative engine optimization (GEO) tool that estimates how likely a business's website content is to be cited in LLM-generated answers.",
         "Built admin-facing systems for reporting and subscription tracking."
       ],
       "industry": [
-        "Built an AI engine optimisation tool for website content, giving businesses insights into their visibility in LLM-generated content.",
+        "Built a generative engine optimization (GEO) tool that estimates how likely a business's website content is to be cited in LLM-generated answers.",
         "Built admin-facing systems for reporting and subscription tracking."
       ]
     }

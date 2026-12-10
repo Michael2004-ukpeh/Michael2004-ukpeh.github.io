@@ -1,12 +1,12 @@
 [
   {
     "date": "Nov 2026",
-    "text": "Preprint under revision — <strong>Does Scheduling Policy Matter?</strong> submitted to MLForSys @ NeurIPS 2026, now being revised for resubmission.",
+    "text": "Paper under revision — <strong>Does Scheduling Policy Matter?</strong> submitted to MLForSys @ NeurIPS 2026, now being revised for resubmission to another venue.",
     "acadOnly": true
   },
   {
     "date": "Jul 2026",
-    "text": "Selected as an <strong>Emerging Leader in AI (ELAI)</strong> by <a href='https://blackinai.github.io' target='_blank' rel='noopener noreferrer' style='color:var(--hi)'>Black in AI</a> — a programme recognising the next generation of Black researchers and engineers in artificial intelligence.",
+    "text": "Selected for the <strong>Emerging Leaders in AI (ELAI) Graduate Prep Program</strong> by <a href='https://blackinai.github.io' target='_blank' rel='noopener noreferrer' style='color:var(--hi)'>Black in AI</a>.",
     "acadOnly": false
   },
   {
@@ -21,7 +21,7 @@
   },
   {
     "date": "2025",
-    "text": "<strong>Best Graduating Student</strong> — highest CGPA in CS out of 114 graduates, University of Port Harcourt. First Class Honours, 4.51/5.00.",
+    "text": "<strong>Best Graduating Student</strong> — Department of Computer Science, University of Port Harcourt, among 114 graduates from an admitted cohort of 180. First Class Honours, 4.51/5.00.",
     "acadOnly": false
   }
 ]

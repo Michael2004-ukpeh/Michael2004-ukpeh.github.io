@@ -17,7 +17,7 @@ export default function About() {
               SJF improved throughput 82% and cut P50 latency 65% over FCFS on the same hardware.
             </p>
             <p>
-              First Class Honours, 4.51/5.00 — Best Graduating Student in CS, UNIPORT (114 graduates).
+              First Class Honours, 4.51/5.00 — Best Graduating Student in CS, UNIPORT (114 graduates, from an admitted cohort of 180).
               I read OS, distributed systems, and inference papers, and write for engineers who learned
               systems before ML.
             </p>

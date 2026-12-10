@@ -10,21 +10,18 @@ export default function Research({ items }: { items: ResearchItem[] }) {
           <div>
             <div className="flex items-center gap-2 flex-wrap mb-1.5">
               <span className="text-[.62rem] tracking-wide uppercase text-[var(--ink3)]">{p.venue}</span>
-              <span className={[
-                'text-[.58rem] tracking-wide uppercase px-1.5 py-0.5 rounded-sm border',
-                p.status === 'published'
-                  ? 'bg-[rgba(107,191,160,.1)] text-[var(--hi2)] border-[rgba(107,191,160,.25)]'
-                  : 'bg-[rgba(126,184,212,.08)] text-[var(--hi)] border-[rgba(126,184,212,.25)]',
-              ].join(' ')}>
-                {p.status === 'published' ? 'Published' : 'In prep.'}
-              </span>
+              {p.status === 'published' && (
+                <span className="text-[.58rem] tracking-wide uppercase px-1.5 py-0.5 rounded-sm border bg-[rgba(107,191,160,.1)] text-[var(--hi2)] border-[rgba(107,191,160,.25)]">
+                  Published
+                </span>
+              )}
             </div>
             <p className="font-serif font-normal leading-[1.4] mb-2 text-[var(--ink)] text-[1rem]">{p.title}</p>
             <p className="text-[.72rem] text-[var(--ink3)] leading-relaxed">
               {p.authors.map((a, i) => (
                 <span key={i}>
-                  {i > 0 && ' · '}
-                  {a === 'Michael Ukpeh'
+                  {i > 0 && (a === 'et al.' ? ' ' : ' · ')}
+                  {/^Michael( D\.)? Ukpeh$/.test(a)
                     ? <strong className="text-[var(--ink2)] font-normal">{a}</strong>
                     : a}
                 </span>
@@ -34,7 +31,7 @@ export default function Research({ items }: { items: ResearchItem[] }) {
           {p.doi
             ? <a href={p.doi} target="_blank" rel="noopener noreferrer"
                  className="text-[.68rem] text-[var(--hi)] no-underline text-right pt-4 block hover:underline">DOI →</a>
-            : <span className="text-[.65rem] text-[var(--ink3)] pt-4 block text-right">Soon</span>}
+            : null}
         </div>
       ))}
     </section>

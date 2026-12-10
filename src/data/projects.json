@@ -3,7 +3,7 @@
     "id": "llm-scheduler",
     "status": "wip",
     "title": "LLM Request Scheduler",
-    "description": "Built in Rust with Apache Kafka to measure how scheduling policy affects CPU-hosted LLM inference. Compared FCFS vs SJF — SJF improved throughput by 82% and reduced P50 latency by 65%. Results feeding into NeurIPS MLForSys preprint.",
+    "description": "Built in Rust with Apache Kafka to measure how scheduling policy affects CPU-hosted LLM inference. Compared FCFS vs SJF — SJF improved throughput by 82% and reduced P50 latency by 65%. Written up in a paper submitted to the MLForSys workshop at NeurIPS 2026, now being revised for resubmission.",
     "stack": ["Rust", "Apache Kafka", "ONNX Runtime", "Python"],
     "link": { "label": "View on GitHub", "url": "https://github.com/Michael2004-ukpeh/llm-request-scheduler" }
   },
