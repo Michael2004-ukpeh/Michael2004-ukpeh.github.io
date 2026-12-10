@@ -30,16 +30,6 @@ export interface ProjectItem {
   link?: { label: string; url: string }
 }
 
-export interface WritingItem {
-  id: string
-  date: string
-  tag: string
-  tagStyle: 'ml' | 'sys' | ''
-  title: string
-  excerpt: string
-  url: string
-}
-
 export interface NewsItem {
   date: string
   text: string
